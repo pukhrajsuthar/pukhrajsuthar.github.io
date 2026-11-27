@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pukhraj Suthar | Magento 2 and Laravel Developer</title>
+<meta name="description" content="Pukhraj Suthar, PHP developer in Jaipur with 15+ years building Magento 2 modules, Laravel APIs and third-party integrations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #ECEFE9;
+    --paper-2: #E0E6DC;
+    --line: #C9D2C4;
+    --forest: #173B33;
+    --text: #2A3530;
+    --muted: #5B6861;
+    --cobalt: #2D4BD8;
+    --lilac: #D9D2F5;
+    --sans: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+    --side: 270px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+  body { margin: 0; background: var(--paper); color: var(--text); font-family: var(--sans); font-size: 1.0625rem; line-height: 1.6; }
+  a { color: var(--cobalt); }
+  :focus-visible { outline: 3px solid var(--cobalt); outline-offset: 3px; border-radius: 3px; }
+  .display { font-variation-settings: "wdth" 62; font-weight: 800; color: var(--forest); line-height: .92; letter-spacing: -0.005em; margin: 0; }
+  h2.display { font-size: clamp(2.8rem, 6vw, 4.6rem); margin-bottom: 1.25rem; }
+
+  /* Layout: sidebar + content */
+  .layout { display: grid; grid-template-columns: var(--side) 1fr; min-height: 100vh; }
+
+  /* File tree */
+  .tree {
+    position: sticky; top: 0; height: 100vh; overflow-y: auto;
+    border-right: 1px solid var(--line); background: var(--paper-2);
+    padding: 2rem 1.25rem; font-family: var(--mono); font-size: .88rem;
+    display: flex; flex-direction: column;
+  }
+  .tree .root { color: var(--muted); margin: 0 0 1rem; word-break: break-all; }
+  .tree ul { list-style: none; margin: 0; padding: 0; }
+  .tree ul ul { padding-left: 1.1rem; border-left: 1px solid var(--line); margin-left: .45rem; }
+  .tree li { margin: .15rem 0; }
+  .tree .dir { color: var(--muted); display: block; padding: .25rem .5rem; }
+  .tree a { display: block; padding: .3rem .5rem; border-radius: 4px; color: var(--text); text-decoration: none; }
+  .tree a:hover { background: var(--paper); }
+  .tree a.active { background: var(--lilac); color: var(--forest); font-weight: 500; }
+  .tree .foot { margin-top: auto; padding-top: 2rem; color: var(--muted); font-size: .8rem; line-height: 1.5; }
+
+  main { min-width: 0; }
+  section { padding: 5.5rem clamp(1.5rem, 5vw, 5rem); border-bottom: 1px solid var(--line); }
+  .file { font-family: var(--mono); font-size: .85rem; color: var(--muted); margin: 0 0 1.5rem; }
+  .inner { max-width: 880px; }
+  .lede { max-width: 58ch; color: var(--muted); margin: 0 0 2.5rem; }
+
+  /* Hero */
+  .hero { padding-top: 4.5rem; }
+  .hero h1 { font-size: clamp(4.2rem, 13vw, 10.5rem); }
+  .hero-row { display: grid; grid-template-columns: 1fr 190px; gap: 2.5rem; align-items: end; margin-top: 2.25rem; max-width: 880px; }
+  .hero .intro { font-size: clamp(1.2rem, 2vw, 1.45rem); line-height: 1.45; max-width: 36ch; margin: 0 0 2rem; color: var(--forest); }
+  .hero .intro mark { background: var(--lilac); color: inherit; padding: 0 .2em; }
+  .actions { display: flex; flex-wrap: wrap; gap: .8rem; }
+  .btn { display: inline-block; padding: .8rem 1.4rem; font-weight: 600; text-decoration: none; border: 2px solid var(--forest); border-radius: 6px; }
+  .btn-solid { background: var(--forest); color: var(--paper); }
+  .btn-solid:hover { background: var(--cobalt); border-color: var(--cobalt); }
+  .btn-line { color: var(--forest); }
+  .btn-line:hover { background: var(--forest); color: var(--paper); }
+  .portrait { position: relative; aspect-ratio: 1; border-radius: 10px; overflow: hidden; background: var(--lilac); display: grid; place-items: center; }
+  .portrait span { font-variation-settings: "wdth" 62; font-weight: 800; font-size: 4.5rem; color: var(--forest); opacity: .4; }
+  .portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .meta { font-family: var(--mono); font-size: .85rem; color: var(--muted); margin-top: .75rem; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .hero h1 .ln { display: block; animation: slide .8s cubic-bezier(.2,.7,.2,1) both; }
+    .hero h1 .ln:nth-child(2) { animation-delay: .1s; }
+    @keyframes slide { from { opacity: 0; transform: translateY(.3em); } to { opacity: 1; transform: none; } }
+  }
+
+  /* About */
+  .about p { max-width: 62ch; margin: 0 0 1.2rem; font-size: 1.12rem; }
+
+  /* Work with filters */
+  .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 2rem; }
+  .chip { font: inherit; font-size: .95rem; font-weight: 500; cursor: pointer; padding: .45rem 1rem; border-radius: 6px; border: 1px solid var(--forest); background: transparent; color: var(--forest); }
+  .chip[aria-pressed="true"] { background: var(--forest); color: var(--paper); }
+  .work-list { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--forest); }
+  .work-list li { display: grid; grid-template-columns: 1.1fr 1.6fr; gap: .5rem 2.5rem; padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
+  .work-list li[hidden] { display: none; }
+  .work-list h3 { margin: 0; font-size: 1.3rem; font-weight: 700; color: var(--forest); line-height: 1.25; }
+  .work-list .client { display: block; font-size: .95rem; font-weight: 400; color: var(--muted); margin-top: .2rem; }
+  .work-list p { margin: 0 0 .6rem; }
+  .tags { font-family: var(--mono); font-size: .8rem; color: var(--cobalt); }
+  .count { font-family: var(--mono); font-size: .85rem; color: var(--muted); margin: 1rem 0 0; }
+
+  /* Changelog */
+  .changelog { list-style: none; margin: 0; padding: 0; }
+  .changelog li { display: grid; grid-template-columns: 170px 1fr; gap: 2rem; padding: 1.75rem 0; border-top: 1px solid var(--line); }
+  .ver { font-variation-settings: "wdth" 62; font-weight: 800; font-size: 3rem; line-height: 1; color: var(--cobalt); }
+  .ver small { display: block; font-family: var(--mono); font-weight: 400; font-size: .8rem; color: var(--muted); margin-top: .5rem; font-variation-settings: normal; }
+  .changelog h3 { margin: 0 0 .2rem; font-size: 1.3rem; color: var(--forest); }
+  .changelog .co { margin: 0 0 .75rem; color: var(--muted); }
+  .changelog ul { margin: 0; padding-left: 1.1rem; }
+  .changelog ul li { display: list-item; padding: 0; border: 0; margin-bottom: .3rem; }
+  .changelog .latest .ver::after { content: "latest"; display: inline-block; vertical-align: middle; margin-left: .6rem; font-family: var(--mono); font-size: .75rem; font-weight: 500; padding: .15rem .5rem; border-radius: 4px; background: var(--lilac); color: var(--forest); font-variation-settings: normal; }
+
+  /* composer.json */
+  .skills-wrap { display: grid; grid-template-columns: 1.15fr 1fr; gap: 3rem; align-items: start; }
+  pre.code { margin: 0; background: var(--forest); color: #E6ECE4; border-radius: 10px; padding: 1.5rem; font-family: var(--mono); font-size: .86rem; line-height: 1.7; overflow-x: auto; }
+  .k { color: #A9BEFF; } .s { color: var(--lilac); } .p { color: #8FA79C; }
+  .plain h3 { margin: 0 0 .3rem; font-size: 1.05rem; color: var(--forest); }
+  .plain p { margin: 0 0 1.25rem; color: var(--text); }
+
+  /* Contact */
+  .contact { background: var(--forest); color: var(--paper); border-bottom: 0; }
+  .contact .file { color: #9DB3A8; }
+  .contact .display { color: var(--paper); }
+  .contact .lede { color: #C5D3CB; }
+  .mail { display: inline-block; font-variation-settings: "wdth" 75; font-weight: 700; font-size: clamp(1.5rem, 4vw, 2.8rem); color: var(--lilac); text-decoration: none; word-break: break-word; }
+  .mail:hover { text-decoration: underline; }
+  .contact .links { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 2rem; }
+  .contact .links a { color: var(--paper); font-weight: 600; }
+  footer { background: var(--forest); color: #9DB3A8; padding: 1.25rem clamp(1.5rem, 5vw, 5rem); font-family: var(--mono); font-size: .8rem; border-top: 1px solid #2B5247; }
+
+  /* Responsive */
+  @media (max-width: 960px) {
+    .layout { grid-template-columns: 1fr; }
+    .tree { position: sticky; top: 0; z-index: 10; height: auto; padding: .6rem 1rem; flex-direction: row; overflow-x: auto; border-right: 0; border-bottom: 1px solid var(--line); }
+    .tree .root, .tree .dir, .tree .foot { display: none; }
+    .tree ul, .tree ul ul { display: flex; gap: .25rem; padding: 0; margin: 0; border: 0; }
+    .tree a { white-space: nowrap; }
+    html { scroll-padding-top: 4rem; }
+    .skills-wrap { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 680px) {
+    .hero-row { grid-template-columns: 1fr; }
+    .portrait { max-width: 170px; }
+    .work-list li, .changelog li { grid-template-columns: 1fr; gap: .6rem; }
+  }
+</style>
+</head>
+<body>
+<div class="layout">
+
+  <nav class="tree" aria-label="Sections">
+    <p class="root">app/code/Pukhraj/Suthar/</p>
+    <ul>
+      <li><a href="#hello">registration.php</a></li>
+      <li><span class="dir">etc/</span>
+        <ul><li><a href="#about">module.xml</a></li></ul>
+      </li>
+      <li><span class="dir">Model/</span>
+        <ul><li><a href="#work">Work.php</a></li></ul>
+      </li>
+      <li><a href="#changelog">CHANGELOG.md</a></li>
+      <li><a href="#skills">composer.json</a></li>
+      <li><a href="#contact">README.md</a></li>
+    </ul>
+    <p class="foot">Jaipur, India<br>Open to remote work</p>
+  </nav>
+
+  <main>
+    <section class="hero" id="hello">
+      <p class="file">registration.php</p>
+      <h1 class="display"><span class="ln">Pukhraj</span><span class="ln">Suthar</span></h1>
+      <div class="hero-row">
+        <div>
+          <p class="intro">I write the <mark>Magento 2 modules</mark> and <mark>Laravel APIs</mark> that run rental platforms, stores and internal dashboards. 15+ years of PHP in production.</p>
+          <div class="actions">
+            <a class="btn btn-solid" href="mailto:pukhrajsuthar5986@gmail.com">Email me</a>
+            <a class="btn btn-line" href="assets/Pukhraj_Suthar_Resume.pdf" download>Download CV</a>
+          </div>
+        </div>
+        <div>
+          <div class="portrait">
+            <span aria-hidden="true">PS</span>
+            <img src="assets/photo.jpg" alt="Portrait of Pukhraj Suthar" onerror="this.remove()">
+          </div>
+          <p class="meta">Currently at Holland2Stay</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="inner">
+        <p class="file">etc/module.xml</p>
+        <h2 class="display">What this module does</h2>
+        <p>I've been building web applications in PHP since 2011, across WordPress, CodeIgniter, Magento and Laravel. These days my focus is Magento 2 backend work and Laravel, including real-time features with Livewire and Reverb.</p>
+        <p>The work I enjoy most is untangling complicated business processes, such as rental contracts, e-signatures, parcel lockers, invoicing and data syncing between apps, and turning them into modules that are reliable and easy for the next developer to maintain.</p>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="inner">
+        <p class="file">Model/Work.php</p>
+        <h2 class="display">Selected work</h2>
+        <p class="lede">Filter by the stack you're hiring for.</p>
+
+        <div class="filters" role="group" aria-label="Filter projects by technology">
+          <button class="chip" aria-pressed="true" data-filter="all">All</button>
+          <button class="chip" aria-pressed="false" data-filter="magento">Magento 2</button>
+          <button class="chip" aria-pressed="false" data-filter="laravel">Laravel</button>
+          <button class="chip" aria-pressed="false" data-filter="ci">CodeIgniter</button>
+          <button class="chip" aria-pressed="false" data-filter="other">WordPress and others</button>
+        </div>
+
+        <ul class="work-list">
+          <li data-tags="magento">
+            <h3>Rental lifecycle backend<span class="client">Holland2Stay</span></h3>
+            <div><p>Magento 2 backend for the full tenant journey: search, applications, contracts, approvals, tasks and tickets, checkout and refunds.</p><span class="tags">magento-2 / php / mysql / ajax</span></div>
+          </li>
+          <li data-tags="magento">
+            <h3>E-signature and contract documents<span class="client">Holland2Stay</span></h3>
+            <div><p>SignRequest API integration for signing rental contracts online, with DOCX contracts generated and updated through PHPWord.</p><span class="tags">signrequest-api / phpword</span></div>
+          </li>
+          <li data-tags="magento">
+            <h3>Smart parcel lockers<span class="client">Holland2Stay</span></h3>
+            <div><p>Cipio API integration so tenants can receive parcels from any courier through modular smart lockers.</p><span class="tags">cipio-api / rest</span></div>
+          </li>
+          <li data-tags="magento">
+            <h3>Operations tools and mail system<span class="client">Holland2Stay</span></h3>
+            <div><p>IT requests, property task manager, invoice management, advanced reports and the H2S Mail System for email campaigns.</p><span class="tags">custom-modules / mysql</span></div>
+          </li>
+          <li data-tags="magento ci">
+            <h3>Magento to CodeIgniter sync API<span class="client">Ellementry</span></h3>
+            <div><p>Feeds store data from Magento 2 into internal dashboards for sales, inventory and reporting.</p><span class="tags">magento-2 / codeigniter / rest</span></div>
+          </li>
+          <li data-tags="ci">
+            <h3>Sales, CRM and product dashboards<span class="client">Ellementry</span></h3>
+            <div><p>Marketplace sales, CRM, retail reporting, product life cycle, team workflow and an MRP calculator, with shipping and payment APIs.</p><span class="tags">codeigniter / mysql</span></div>
+          </li>
+          <li data-tags="laravel">
+            <h3>Designer Tools and RFQ Dashboard<span class="client">Ellementry</span></h3>
+            <div><p>Design approval workflow, merchant and sample management, RFQs, leads and the Hawk Eye orders dashboard.</p><span class="tags">laravel / mysql</span></div>
+          </li>
+          <li data-tags="magento">
+            <h3>Hilite Bikes<span class="client">E-commerce store</span></h3>
+            <div><p>Magento 2 store with a custom theme integration.</p><span class="tags">magento-2 / theming</span></div>
+          </li>
+          <li data-tags="other">
+            <h3>DIY Flyer<span class="client">Product designer</span></h3>
+            <div><p>WooCommerce store where customers design their own flyers on a Fabric.js canvas.</p><span class="tags">woocommerce / fabric.js</span></div>
+          </li>
+          <li data-tags="other">
+            <h3>James Blond<span class="client">Admin panel</span></h3>
+            <div><p>Core PHP admin panel with invoicing through the XERO API.</p><span class="tags">core-php / xero-api</span></div>
+          </li>
+          <li data-tags="other">
+            <h3>Quickjustling<span class="client">Delivery platform</span></h3>
+            <div><p>OpenCart delivery platform with driver and vendor management.</p><span class="tags">opencart / php</span></div>
+          </li>
+        </ul>
+        <p class="count" aria-live="polite">Showing 11 projects</p>
+      </div>
+    </section>
+
+    <section id="changelog">
+      <div class="inner">
+        <p class="file">CHANGELOG.md</p>
+        <h2 class="display">Release history</h2>
+        <p class="lede">Every job has been a major version.</p>
+        <ol class="changelog">
+          <li class="latest">
+            <div class="ver">6.0.0<small>Oct 2021 – now</small></div>
+            <div>
+              <h3>Magento 2 Developer</h3>
+              <p class="co">Holland2Stay, Code2Stay Private Limited, Jaipur</p>
+              <ul>
+                <li>Architected and maintain the Magento 2 backend for the complete rental lifecycle.</li>
+                <li>Added SignRequest e-signatures and Cipio smart locker integrations.</li>
+                <li>Built modules for reporting, document generation, invoicing and email campaigns.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="ver">5.0.0<small>Sep 2019 – Oct 2021</small></div>
+            <div>
+              <h3>Senior PHP Programmer</h3>
+              <p class="co">Ellementry, Dileep Essentials Pvt. Ltd., Jaipur</p>
+              <ul><li>Full-cycle development of four internal apps in Laravel and CodeIgniter, plus a Magento sync API.</li></ul>
+            </div>
+          </li>
+          <li>
+            <div class="ver">4.0.0<small>Jul 2018 – Sep 2019</small></div>
+            <div>
+              <h3>Senior PHP Programmer</h3>
+              <p class="co">RG InfoTech Pvt. Ltd., Jaipur</p>
+              <ul><li>Magento 2 and CodeIgniter stores, with Fabric.js product configurators.</li></ul>
+            </div>
+          </li>
+          <li>
+            <div class="ver">3.0.0<small>Mar 2014 – Jun 2018</small></div>
+            <div>
+              <h3>Senior PHP Programmer</h3>
+              <p class="co">W3care Technologies, Jaipur</p>
+              <ul><li>WordPress, ExpressionEngine and Core PHP projects, XERO integrations and custom plugins.</li></ul>
+            </div>
+          </li>
+          <li>
+            <div class="ver">2.0.0<small>Jun 2012 – Mar 2014</small></div>
+            <div>
+              <h3>PHP Programmer</h3>
+              <p class="co">Dotsquares Pvt. Ltd., Jaipur</p>
+              <ul><li>WordPress plugins and Joomla templates for international clients.</li></ul>
+            </div>
+          </li>
+          <li>
+            <div class="ver">1.0.0<small>Feb 2011 – Jun 2012</small></div>
+            <div>
+              <h3>PHP Programmer, first release</h3>
+              <p class="co">Web Connect Pvt. Ltd., Surat</p>
+              <ul><li>WordPress and Core PHP websites.</li></ul>
+            </div>
+          </li>
+          <li>
+            <div class="ver">0.1.0<small>2004 – 2010</small></div>
+            <div>
+              <h3>Pre-release: education</h3>
+              <ul>
+                <li>MCA, University Computer Center (Vigyan Bhawan), Udaipur, 2007–2010</li>
+                <li>B.Sc. Mathematics, Govt. College, Sirohi, 2004–2007</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="inner">
+        <p class="file">composer.json</p>
+        <h2 class="display">Dependencies</h2>
+        <p class="lede">What I build with, in both formats.</p>
+        <div class="skills-wrap">
+<pre class="code"><span class="p">{</span>
+  <span class="k">"name"</span><span class="p">:</span> <span class="s">"pukhraj/suthar"</span><span class="p">,</span>
+  <span class="k">"require"</span><span class="p">: {</span>
+    <span class="k">"php"</span><span class="p">:</span> <span class="s">"^8.3"</span><span class="p">,</span>
+    <span class="k">"magento/magento2"</span><span class="p">:</span> <span class="s">"expert"</span><span class="p">,</span>
+    <span class="k">"laravel/framework"</span><span class="p">:</span> <span class="s">"advanced"</span><span class="p">,</span>
+    <span class="k">"livewire/livewire"</span><span class="p">:</span> <span class="s">"*"</span><span class="p">,</span>
+    <span class="k">"laravel/reverb"</span><span class="p">:</span> <span class="s">"*"</span><span class="p">,</span>
+    <span class="k">"codeigniter/framework"</span><span class="p">:</span> <span class="s">"advanced"</span><span class="p">,</span>
+    <span class="k">"wordpress/core"</span><span class="p">:</span> <span class="s">"advanced"</span><span class="p">,</span>
+    <span class="k">"ext-mysql"</span><span class="p">:</span> <span class="s">"*"</span>
+  <span class="p">},</span>
+  <span class="k">"integrations"</span><span class="p">: [</span>
+    <span class="s">"signrequest"</span><span class="p">,</span> <span class="s">"cipio"</span><span class="p">,</span> <span class="s">"xero"</span><span class="p">,</span>
+    <span class="s">"payment-gateways"</span><span class="p">,</span> <span class="s">"shipping-apis"</span>
+  <span class="p">],</span>
+  <span class="k">"since"</span><span class="p">:</span> <span class="s">"2011"</span>
+<span class="p">}</span></pre>
+          <div class="plain">
+            <h3>Platforms</h3>
+            <p>Magento 2, Laravel, WordPress, CodeIgniter, ExpressionEngine, OpenCart, Zend, Phalcon</p>
+            <h3>Modern Laravel</h3>
+            <p>Livewire, Alpine.js, Reverb and Echo for WebSockets and presence channels</p>
+            <h3>Languages and data</h3>
+            <p>PHP 8.3, JavaScript, jQuery, Ajax, HTML, CSS, MySQL</p>
+            <h3>Delivery</h3>
+            <p>Git, Docker, LAMP and XAMPP, cPanel deployment</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="inner">
+        <p class="file">README.md</p>
+        <h2 class="display">Need a Magento or Laravel developer?</h2>
+        <p class="lede">Custom modules, API integrations, or a backend that needs fixing. Email me and I'll reply within a day.</p>
+        <a class="mail" href="mailto:pukhrajsuthar5986@gmail.com">pukhrajsuthar5986@gmail.com</a>
+        <div class="links">
+          <a href="https://wa.me/919783692458">WhatsApp</a>
+          <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a>
+          <a href="https://github.com/YOUR-GITHUB">GitHub</a>
+          <a href="assets/Pukhraj_Suthar_Resume.pdf" download>Download CV</a>
+        </div>
+      </div>
+    </section>
+    <footer>© 2026 Pukhraj Suthar, Jaipur</footer>
+  </main>
+</div>
+
+<script>
+  // Project filter
+  const chips = document.querySelectorAll('.chip');
+  const items = document.querySelectorAll('.work-list li');
+  const count = document.querySelector('.count');
+  chips.forEach(chip => chip.addEventListener('click', () => {
+    chips.forEach(c => c.setAttribute('aria-pressed', c === chip));
+    const f = chip.dataset.filter;
+    let shown = 0;
+    items.forEach(li => {
+      const match = f === 'all' || li.dataset.tags.split(' ').includes(f);
+      li.hidden = !match;
+      if (match) shown++;
+    });
+    count.textContent = 'Showing ' + shown + (shown === 1 ? ' project' : ' projects');
+  }));
+
+  // Highlight current file in the tree
+  const links = document.querySelectorAll('.tree a');
+  const byId = {};
+  links.forEach(a => byId[a.getAttribute('href').slice(1)] = a);
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        links.forEach(a => a.classList.remove('active'));
+        const a = byId[e.target.id];
+        if (a) {
+          a.classList.add('active');
+          if (window.innerWidth <= 960) a.scrollIntoView({ inline: 'center', block: 'nearest' });
+        }
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => obs.observe(s));
+</script>
+</body>
+</html>
