@@ -3,421 +3,471 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pukhraj Suthar | Magento 2 and Laravel Developer</title>
-<meta name="description" content="Pukhraj Suthar, PHP developer in Jaipur with 15+ years building Magento 2 modules, Laravel APIs and third-party integrations.">
+<title>Pukhraj Suthar | Magento 2, Laravel &amp; PHP Development Services</title>
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://pukhrajsuthar.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 48%22%3E%3Crect width=%2248%22 height=%2248%22 rx=%2213%22 fill=%22%230B1B3F%22/%3E%3Cpath d=%22M17 10c-4 0-5 2-5 5v4c0 2.500-1 4-4 5 3 1 4 2.500 4 5v4c0 3 1 5 5 5M31 10c4 0 5 2 5 5v4c0 2.500 1 4 4 5-3 1-4 2.500-4 5v4c0 3-1 5-5 5%22 fill=%22none%22 stroke=%22%237DB2FF%22 stroke-width=%223%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3Cpath d=%22M20.500 31V17h4.500a3.600 3.600 0 0 1 0 7.200h-4.500%22 fill=%22none%22 stroke=%22%23fff%22 stroke-width=%223%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3Ccircle cx=%2229%22 cy=%2231%22 r=%222%22 fill=%22%23FF7A1A%22/%3E%3C/svg%3E">
+<meta name="description" content="IT services by a PHP developer with 14+ years of experience: Magento 2, Laravel, custom web applications, API integrations and support. Based in Jaipur, India.">
+<meta name="author" content="Pukhraj Suthar">
+<meta name="keywords" content="Magento 2 developer, Laravel developer, PHP developer India, Jaipur web development, e-commerce development, API integration, custom web applications, WordPress developer">
+<meta name="theme-color" content="#0B1B3F">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pukhrajsuthar.github.io/">
+<meta property="og:site_name" content="Pukhraj Suthar | IT Solutions">
+<meta property="og:title" content="Pukhraj Suthar | Magento 2, Laravel &amp; PHP Development Services">
+<meta property="og:description" content="Magento 2 stores, Laravel applications, custom business tools and API integrations by a senior PHP engineer with 14+ years of experience.">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pukhraj Suthar | Magento 2, Laravel &amp; PHP Development Services">
+<meta name="twitter:description" content="Magento 2, Laravel, custom web apps and API integrations. 14+ years of PHP experience. Based in Jaipur, India.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Pukhraj Suthar | IT Solutions","description":"Magento 2 development, Laravel web applications, API integrations, custom business tools, WordPress and CodeIgniter work, plus maintenance and support.","founder":{"@type":"Person","name":"Pukhraj Suthar","jobTitle":"Senior PHP Engineer"},"email":"pukhrajsuthar5986@gmail.com","telephone":"+91-9783692458","address":{"@type":"PostalAddress","addressLocality":"Jaipur","addressRegion":"Rajasthan","addressCountry":"IN"},"areaServed":"Worldwide","sameAs":["https://www.linkedin.com/in/pukhraj-suthar-30ba6743"],"knowsAbout":["Magento 2","Laravel","PHP","WordPress","CodeIgniter","REST API","E-commerce"],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Magento 2 Development"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Laravel Web Applications"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"API & Integrations"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Maintenance & Support"}}]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --paper: #ECEFE9;
-    --paper-2: #E0E6DC;
-    --line: #C9D2C4;
-    --forest: #173B33;
-    --text: #2A3530;
-    --muted: #5B6861;
-    --cobalt: #2D4BD8;
-    --lilac: #D9D2F5;
-    --sans: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
-    --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
-    --side: 270px;
-  }
-  *, *::before, *::after { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
-  body { margin: 0; background: var(--paper); color: var(--text); font-family: var(--sans); font-size: 1.0625rem; line-height: 1.6; }
-  a { color: var(--cobalt); }
-  :focus-visible { outline: 3px solid var(--cobalt); outline-offset: 3px; border-radius: 3px; }
-  .display { font-variation-settings: "wdth" 62; font-weight: 800; color: var(--forest); line-height: .92; letter-spacing: -0.005em; margin: 0; }
-  h2.display { font-size: clamp(2.8rem, 6vw, 4.6rem); margin-bottom: 1.25rem; }
+:root{
+  --navy:#0B1B3F;--navy2:#13306B;--blue:#1F6BFF;--blue-d:#1553D1;--sky:#E8F0FF;--orange:#FF7A1A;
+  --bg:#fff;--soft:#F4F7FC;--line:#E1E8F4;--text:#1B2840;--muted:#5C6B87;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);color:var(--text);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+svg{display:block}
 
-  /* Layout: sidebar + content */
-  .layout { display: grid; grid-template-columns: var(--side) 1fr; min-height: 100vh; }
+/* top strip + header */
+.strip{background:var(--navy);color:#C6D3F0;font-size:.82rem}
+.strip .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.strip a{text-decoration:none}.strip a:hover{color:#fff}
+.strip span+span{margin-left:22px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.2rem;letter-spacing:-.02em;color:var(--navy)}
+.logo .mark{width:42px;height:42px;flex:none;filter:drop-shadow(0 6px 10px rgba(11,27,63,.25));transition:.3s}
+.logo:hover .mark{transform:rotate(-6deg) scale(1.05)}
+.word{display:grid;line-height:1.1}
+.word b{font-size:1.3rem;font-weight:800;letter-spacing:-.03em;color:var(--navy)}
+.word em{font-style:normal;color:var(--orange)}
+.word small{font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+nav{display:flex;align-items:center;gap:30px;font-weight:600;font-size:.94rem}
+nav a{text-decoration:none;color:var(--muted);transition:.2s}
+nav a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--sans);font-weight:700;font-size:.95rem;text-decoration:none;padding:14px 26px;border-radius:10px;border:2px solid transparent;cursor:pointer;transition:.2s}
+.btn.pri{background:var(--blue);color:#fff;box-shadow:0 10px 24px -10px rgba(31,107,255,.8)}
+.btn.pri:hover{background:var(--blue-d);transform:translateY(-2px)}
+.btn.org{background:var(--orange);color:#fff;box-shadow:0 10px 24px -10px rgba(255,122,26,.8)}
+.btn.org:hover{filter:brightness(.95);transform:translateY(-2px)}
+.btn.out{border-color:var(--line);color:var(--navy);background:#fff}
+.btn.out:hover{border-color:var(--blue);color:var(--blue)}
+nav .btn{padding:10px 20px;font-size:.88rem;color:#fff}
+nav .btn:hover{color:#fff}
 
-  /* File tree */
-  .tree {
-    position: sticky; top: 0; height: 100vh; overflow-y: auto;
-    border-right: 1px solid var(--line); background: var(--paper-2);
-    padding: 2rem 1.25rem; font-family: var(--mono); font-size: .88rem;
-    display: flex; flex-direction: column;
-  }
-  .tree .root { color: var(--muted); margin: 0 0 1rem; word-break: break-all; }
-  .tree ul { list-style: none; margin: 0; padding: 0; }
-  .tree ul ul { padding-left: 1.1rem; border-left: 1px solid var(--line); margin-left: .45rem; }
-  .tree li { margin: .15rem 0; }
-  .tree .dir { color: var(--muted); display: block; padding: .25rem .5rem; }
-  .tree a { display: block; padding: .3rem .5rem; border-radius: 4px; color: var(--text); text-decoration: none; }
-  .tree a:hover { background: var(--paper); }
-  .tree a.active { background: var(--lilac); color: var(--forest); font-weight: 500; }
-  .tree .foot { margin-top: auto; padding-top: 2rem; color: var(--muted); font-size: .8rem; line-height: 1.5; }
+/* hero */
+.hero{position:relative;background:linear-gradient(180deg,#F1F6FF 0%,#fff 100%);overflow:hidden;padding:84px 0 96px}
+.hero::before{content:"";position:absolute;right:-180px;top:-180px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(31,107,255,.16),transparent 65%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);padding:7px 16px;border-radius:999px;font-size:.84rem;font-weight:700;color:var(--navy);box-shadow:0 4px 14px -6px rgba(11,27,63,.2)}
+.badge i{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+h1{font-size:clamp(2.4rem,5vw,3.9rem);line-height:1.08;letter-spacing:-.035em;font-weight:800;color:var(--navy);margin-top:22px}
+h1 em{font-style:normal;color:var(--blue);position:relative;white-space:nowrap}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:10px;background:rgba(255,122,26,.28);z-index:-1;border-radius:4px}
+.lead{font-size:1.15rem;color:var(--muted);margin-top:22px;max-width:52ch}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.checks{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;font-size:.9rem;font-weight:600;color:var(--navy)}
+.checks span{display:flex;align-items:center;gap:8px}
+.checks svg{width:18px;height:18px;color:#22a35a}
 
-  main { min-width: 0; }
-  section { padding: 5.5rem clamp(1.5rem, 5vw, 5rem); border-bottom: 1px solid var(--line); }
-  .file { font-family: var(--mono); font-size: .85rem; color: var(--muted); margin: 0 0 1.5rem; }
-  .inner { max-width: 880px; }
-  .lede { max-width: 58ch; color: var(--muted); margin: 0 0 2.5rem; }
+/* hero visual */
+.visual{position:relative;padding:20px 0 30px 20px}
+.dash{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 40px 70px -30px rgba(11,27,63,.35);overflow:hidden}
+.dash-h{display:flex;gap:6px;align-items:center;padding:13px 16px;background:var(--soft);border-bottom:1px solid var(--line)}
+.dash-h i{width:10px;height:10px;border-radius:50%;background:#cfd8ea}
+.dash-h b{margin-left:12px;font-size:.72rem;color:var(--muted);font-weight:600;background:#fff;border:1px solid var(--line);padding:3px 14px;border-radius:6px;flex:1;max-width:240px}
+.dash-b{padding:22px}
+.dash-t{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.dash-t h4{font-size:1rem;color:var(--navy)}
+.dash-t span{font-size:.72rem;background:var(--sky);color:var(--blue);padding:4px 10px;border-radius:999px;font-weight:700}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.kpi{background:var(--soft);border-radius:12px;padding:14px}
+.kpi small{font-size:.7rem;color:var(--muted);font-weight:600}
+.kpi b{display:block;font-size:1.25rem;color:var(--navy);letter-spacing:-.02em}
+.kpi em{font-style:normal;font-size:.7rem;color:#22a35a;font-weight:700}
+.bars{display:flex;align-items:flex-end;gap:10px;height:120px;margin-top:20px;padding:0 4px}
+.bars i{flex:1;border-radius:6px 6px 0 0;background:linear-gradient(180deg,var(--blue),#6EA2FF);animation:grow 1.2s ease-out both;transform-origin:bottom}
+.bars i:nth-child(even){background:linear-gradient(180deg,var(--navy2),#4B6BB5)}
+@keyframes grow{from{transform:scaleY(0)}}
+.rows{margin-top:18px;display:grid;gap:8px}
+.rows div{display:flex;justify-content:space-between;font-size:.78rem;padding:9px 12px;border:1px solid var(--line);border-radius:8px;color:var(--muted);font-weight:600}
+.rows b{color:var(--navy)}
+.rows span{color:#22a35a;font-weight:700}
+.float{position:absolute;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:0 20px 40px -16px rgba(11,27,63,.35);display:flex;gap:12px;align-items:center;font-size:.8rem;font-weight:700;color:var(--navy);animation:bob 5s ease-in-out infinite}
+.float small{display:block;font-weight:500;color:var(--muted);font-size:.7rem}
+.float .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--sky);color:var(--blue)}
+.float .ic svg{width:19px;height:19px}
+.f1{left:-14px;bottom:70px}
+.f2{right:-12px;top:-4px;animation-delay:-2.5s}
+.f2 .ic{background:#FFF0E3;color:var(--orange)}
+@keyframes bob{50%{transform:translateY(-10px)}}
 
-  /* Hero */
-  .hero { padding-top: 4.5rem; }
-  .hero h1 { font-size: clamp(4.2rem, 13vw, 10.5rem); }
-  .hero-row { display: grid; grid-template-columns: 1fr 190px; gap: 2.5rem; align-items: end; margin-top: 2.25rem; max-width: 880px; }
-  .hero .intro { font-size: clamp(1.2rem, 2vw, 1.45rem); line-height: 1.45; max-width: 36ch; margin: 0 0 2rem; color: var(--forest); }
-  .hero .intro mark { background: var(--lilac); color: inherit; padding: 0 .2em; }
-  .actions { display: flex; flex-wrap: wrap; gap: .8rem; }
-  .btn { display: inline-block; padding: .8rem 1.4rem; font-weight: 600; text-decoration: none; border: 2px solid var(--forest); border-radius: 6px; }
-  .btn-solid { background: var(--forest); color: var(--paper); }
-  .btn-solid:hover { background: var(--cobalt); border-color: var(--cobalt); }
-  .btn-line { color: var(--forest); }
-  .btn-line:hover { background: var(--forest); color: var(--paper); }
-  .portrait { position: relative; aspect-ratio: 1; border-radius: 10px; overflow: hidden; background: var(--lilac); display: grid; place-items: center; }
-  .portrait span { font-variation-settings: "wdth" 62; font-weight: 800; font-size: 4.5rem; color: var(--forest); opacity: .4; }
-  .portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .meta { font-family: var(--mono); font-size: .85rem; color: var(--muted); margin-top: .75rem; }
+/* stats */
+.stats{background:var(--navy);color:#fff;padding:46px 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.stats b{display:block;font-size:2.4rem;font-weight:800;letter-spacing:-.03em}
+.stats b span{color:var(--orange)}
+.stats small{color:#9FB3DE;font-size:.88rem}
+.stats .wrap>div+div{border-left:1px solid rgba(255,255,255,.12)}
 
-  @media (prefers-reduced-motion: no-preference) {
-    .hero h1 .ln { display: block; animation: slide .8s cubic-bezier(.2,.7,.2,1) both; }
-    .hero h1 .ln:nth-child(2) { animation-delay: .1s; }
-    @keyframes slide { from { opacity: 0; transform: translateY(.3em); } to { opacity: 1; transform: none; } }
-  }
+section{padding:100px 0}
+.head{max-width:640px;margin-bottom:54px}
+.head.c{margin-inline:auto;text-align:center}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);background:var(--sky);padding:5px 14px;border-radius:999px}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.15;letter-spacing:-.03em;font-weight:800;color:var(--navy);margin-top:16px}
+.head p{color:var(--muted);margin-top:14px;font-size:1.05rem}
 
-  /* About */
-  .about p { max-width: 62ch; margin: 0 0 1.2rem; font-size: 1.12rem; }
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.s-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:34px 30px;transition:.3s;position:relative;overflow:hidden}
+.s-card::after{content:"";position:absolute;left:0;top:0;height:4px;width:0;background:linear-gradient(90deg,var(--blue),var(--orange));transition:.4s}
+.s-card:hover{transform:translateY(-6px);box-shadow:0 30px 50px -28px rgba(11,27,63,.35);border-color:transparent}
+.s-card:hover::after{width:100%}
+.s-ic{width:56px;height:56px;border-radius:14px;background:var(--sky);color:var(--blue);display:grid;place-items:center;margin-bottom:22px;transition:.3s}
+.s-ic svg{width:28px;height:28px}
+.s-card:hover .s-ic{background:var(--blue);color:#fff}
+.s-card h3{font-size:1.2rem;color:var(--navy);margin-bottom:10px;letter-spacing:-.01em}
+.s-card p{color:var(--muted);font-size:.95rem}
+.s-card ul{list-style:none;margin-top:18px;display:grid;gap:8px;font-size:.88rem;font-weight:600;color:var(--text)}
+.s-card li{display:flex;gap:10px;align-items:center}
+.s-card li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--orange);flex:none}
 
-  /* Work with filters */
-  .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 2rem; }
-  .chip { font: inherit; font-size: .95rem; font-weight: 500; cursor: pointer; padding: .45rem 1rem; border-radius: 6px; border: 1px solid var(--forest); background: transparent; color: var(--forest); }
-  .chip[aria-pressed="true"] { background: var(--forest); color: var(--paper); }
-  .work-list { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--forest); }
-  .work-list li { display: grid; grid-template-columns: 1.1fr 1.6fr; gap: .5rem 2.5rem; padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
-  .work-list li[hidden] { display: none; }
-  .work-list h3 { margin: 0; font-size: 1.3rem; font-weight: 700; color: var(--forest); line-height: 1.25; }
-  .work-list .client { display: block; font-size: .95rem; font-weight: 400; color: var(--muted); margin-top: .2rem; }
-  .work-list p { margin: 0 0 .6rem; }
-  .tags { font-family: var(--mono); font-size: .8rem; color: var(--cobalt); }
-  .count { font-family: var(--mono); font-size: .85rem; color: var(--muted); margin: 1rem 0 0; }
+/* why */
+.why{background:var(--soft)}
+.why .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.profile{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;border-radius:24px;padding:40px;position:relative;overflow:hidden}
+.profile::after{content:"";position:absolute;right:-70px;bottom:-70px;width:240px;height:240px;border-radius:50%;background:rgba(255,122,26,.25)}
+.avatar{width:92px;height:92px;border-radius:50%;background:linear-gradient(135deg,var(--orange),#FFB066);display:grid;place-items:center;font-size:2rem;font-weight:800;color:#fff;border:4px solid rgba(255,255,255,.2)}
+.profile h3{font-size:1.6rem;margin-top:20px;letter-spacing:-.02em}
+.profile p{color:#B7C6EA;margin-top:4px}
+.profile .tl{margin-top:26px;display:grid;gap:14px;position:relative;z-index:1}
+.profile .tl div{display:flex;justify-content:space-between;gap:12px;font-size:.9rem;border-top:1px solid rgba(255,255,255,.14);padding-top:14px}
+.profile .tl span{color:#9FB3DE}
+.points{display:grid;gap:22px;margin-top:8px}
+.pt{display:flex;gap:18px}
+.pt .n{flex:none;width:46px;height:46px;border-radius:12px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;color:var(--blue);box-shadow:0 8px 18px -10px rgba(11,27,63,.3)}
+.pt .n svg{width:22px;height:22px}
+.pt h3{color:var(--navy);font-size:1.08rem}
+.pt p{color:var(--muted);font-size:.93rem;margin-top:2px}
 
-  /* Changelog */
-  .changelog { list-style: none; margin: 0; padding: 0; }
-  .changelog li { display: grid; grid-template-columns: 170px 1fr; gap: 2rem; padding: 1.75rem 0; border-top: 1px solid var(--line); }
-  .ver { font-variation-settings: "wdth" 62; font-weight: 800; font-size: 3rem; line-height: 1; color: var(--cobalt); }
-  .ver small { display: block; font-family: var(--mono); font-weight: 400; font-size: .8rem; color: var(--muted); margin-top: .5rem; font-variation-settings: normal; }
-  .changelog h3 { margin: 0 0 .2rem; font-size: 1.3rem; color: var(--forest); }
-  .changelog .co { margin: 0 0 .75rem; color: var(--muted); }
-  .changelog ul { margin: 0; padding-left: 1.1rem; }
-  .changelog ul li { display: list-item; padding: 0; border: 0; margin-bottom: .3rem; }
-  .changelog .latest .ver::after { content: "latest"; display: inline-block; vertical-align: middle; margin-left: .6rem; font-family: var(--mono); font-size: .75rem; font-weight: 500; padding: .15rem .5rem; border-radius: 4px; background: var(--lilac); color: var(--forest); font-variation-settings: normal; }
+/* work */
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.case{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;transition:.3s}
+.case:hover{transform:translateY(-6px);box-shadow:0 30px 50px -28px rgba(11,27,63,.35)}
+.case-top{height:150px;display:flex;align-items:flex-end;padding:20px;color:#fff;font-weight:800;font-size:1.5rem;letter-spacing:-.02em;position:relative}
+.case-top small{position:absolute;top:16px;left:20px;font-size:.7rem;font-weight:700;letter-spacing:.08em;background:rgba(255,255,255,.2);padding:4px 10px;border-radius:999px}
+.c1{background:linear-gradient(135deg,#1F6BFF,#0B1B3F)}
+.c2{background:linear-gradient(135deg,#FF7A1A,#B8410A)}
+.c3{background:linear-gradient(135deg,#0E9F8E,#0B3F57)}
+.case-b{padding:26px;flex:1}
+.case-b p{color:var(--muted);font-size:.94rem}
+.case-b ul{list-style:none;display:grid;gap:8px;margin-top:16px;font-size:.88rem;font-weight:600}
+.case-b li::before{content:"✓ ";color:#22a35a}
+.tech{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:48px}
+.tech span{border:1px solid var(--line);background:#fff;padding:9px 18px;border-radius:999px;font-weight:700;font-size:.86rem;color:var(--navy)}
 
-  /* composer.json */
-  .skills-wrap { display: grid; grid-template-columns: 1.15fr 1fr; gap: 3rem; align-items: start; }
-  pre.code { margin: 0; background: var(--forest); color: #E6ECE4; border-radius: 10px; padding: 1.5rem; font-family: var(--mono); font-size: .86rem; line-height: 1.7; overflow-x: auto; }
-  .k { color: #A9BEFF; } .s { color: var(--lilac); } .p { color: #8FA79C; }
-  .plain h3 { margin: 0 0 .3rem; font-size: 1.05rem; color: var(--forest); }
-  .plain p { margin: 0 0 1.25rem; color: var(--text); }
+/* process */
+.proc{background:var(--navy);color:#fff}
+.proc h2{color:#fff}
+.proc .head p{color:#9FB3DE}
+.proc .eyebrow{background:rgba(255,255,255,.1);color:#8FB4FF}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:s;position:relative}
+.step{counter-increment:s;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:30px 26px;transition:.3s}
+.step:hover{background:rgba(255,255,255,.09);transform:translateY(-4px)}
+.step::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--orange);font-weight:800;margin-bottom:20px}
+.step h3{margin-bottom:8px}
+.step p{color:#A9BAE0;font-size:.92rem}
 
-  /* Contact */
-  .contact { background: var(--forest); color: var(--paper); border-bottom: 0; }
-  .contact .file { color: #9DB3A8; }
-  .contact .display { color: var(--paper); }
-  .contact .lede { color: #C5D3CB; }
-  .mail { display: inline-block; font-variation-settings: "wdth" 75; font-weight: 700; font-size: clamp(1.5rem, 4vw, 2.8rem); color: var(--lilac); text-decoration: none; word-break: break-word; }
-  .mail:hover { text-decoration: underline; }
-  .contact .links { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 2rem; }
-  .contact .links a { color: var(--paper); font-weight: 600; }
-  footer { background: var(--forest); color: #9DB3A8; padding: 1.25rem clamp(1.5rem, 5vw, 5rem); font-family: var(--mono); font-size: .8rem; border-top: 1px solid #2B5247; }
+/* faq */
+.faq{max-width:800px;margin:0 auto;display:grid;gap:14px}
+details{border:1px solid var(--line);border-radius:14px;background:#fff;padding:0 24px;transition:.2s}
+details[open]{border-color:var(--blue);box-shadow:0 14px 30px -20px rgba(31,107,255,.6)}
+summary{cursor:pointer;font-weight:700;color:var(--navy);padding:20px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--blue);transition:.2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);padding-bottom:20px;font-size:.95rem}
 
-  /* Responsive */
-  @media (max-width: 960px) {
-    .layout { grid-template-columns: 1fr; }
-    .tree { position: sticky; top: 0; z-index: 10; height: auto; padding: .6rem 1rem; flex-direction: row; overflow-x: auto; border-right: 0; border-bottom: 1px solid var(--line); }
-    .tree .root, .tree .dir, .tree .foot { display: none; }
-    .tree ul, .tree ul ul { display: flex; gap: .25rem; padding: 0; margin: 0; border: 0; }
-    .tree a { white-space: nowrap; }
-    html { scroll-padding-top: 4rem; }
-    .skills-wrap { grid-template-columns: 1fr; }
-  }
-  @media (max-width: 680px) {
-    .hero-row { grid-template-columns: 1fr; }
-    .portrait { max-width: 170px; }
-    .work-list li, .changelog li { grid-template-columns: 1fr; gap: .6rem; }
-  }
+/* contact */
+.contact{background:var(--soft)}
+.cbox{display:grid;grid-template-columns:.85fr 1.15fr;border-radius:26px;overflow:hidden;box-shadow:0 40px 70px -40px rgba(11,27,63,.4);background:#fff}
+.cl{background:linear-gradient(160deg,var(--blue),var(--navy2));color:#fff;padding:48px 42px}
+.cl h2{color:#fff;margin-top:0}
+.cl>p{color:#CFE0FF;margin-top:14px}
+.ways{display:grid;gap:14px;margin-top:34px}
+.ways a{display:flex;gap:14px;align-items:center;text-decoration:none;background:rgba(255,255,255,.12);border-radius:14px;padding:14px 18px;transition:.2s}
+.ways a:hover{background:rgba(255,255,255,.22);transform:translateX(4px)}
+.ways svg{width:22px;height:22px;flex:none}
+.ways small{display:block;font-size:.72rem;color:#BBD0FF}
+.ways span{font-weight:700;font-size:.93rem;word-break:break-all}
+form{padding:48px 42px;display:grid;gap:16px;align-content:start}
+form h3{font-size:1.4rem;color:var(--navy);letter-spacing:-.02em}
+label{font-size:.8rem;font-weight:700;color:var(--navy);display:grid;gap:7px}
+input,select,textarea{font:inherit;font-size:.95rem;border:1.5px solid var(--line);border-radius:10px;padding:13px 15px;width:100%;background:#fff;color:var(--text);transition:.2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(31,107,255,.15)}
+textarea{min-height:120px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.note{font-size:.78rem;color:var(--muted)}
+
+footer{background:var(--navy);color:#9FB3DE;padding:34px 0;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+
+.wa{position:fixed;right:22px;bottom:22px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;color:#fff;box-shadow:0 14px 30px -8px rgba(37,211,102,.7);transition:.2s}
+.wa:hover{transform:scale(1.1)}
+.wa svg{width:28px;height:28px}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:980px){
+  .hero .wrap,.why .wrap,.cbox{grid-template-columns:1fr}
+  .svc,.cases{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .stats .wrap{grid-template-columns:1fr 1fr}
+  .stats .wrap>div:nth-child(3){border-left:0}
+  .visual{padding:20px 14px 30px}
+}
+@media(max-width:640px){
+  nav a:not(.btn){display:none}
+  .strip span:last-child{display:none}
+  .hero{padding:52px 0 64px}
+  section{padding:68px 0}
+  .svc,.cases,.steps,.row{grid-template-columns:1fr}
+  .cl,form{padding:32px 24px}
+  .f1{left:0}.f2{right:0}
+  h1 em{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="layout">
 
-  <nav class="tree" aria-label="Sections">
-    <p class="root">app/code/Pukhraj/Suthar/</p>
-    <ul>
-      <li><a href="#hello">registration.php</a></li>
-      <li><span class="dir">etc/</span>
-        <ul><li><a href="#about">module.xml</a></li></ul>
-      </li>
-      <li><span class="dir">Model/</span>
-        <ul><li><a href="#work">Work.php</a></li></ul>
-      </li>
-      <li><a href="#changelog">CHANGELOG.md</a></li>
-      <li><a href="#skills">composer.json</a></li>
-      <li><a href="#contact">README.md</a></li>
-    </ul>
-    <p class="foot">Jaipur, India<br>Open to remote work</p>
-  </nav>
+<div class="strip"><div class="wrap">
+  <div><span>📍 Jaipur, Rajasthan, India</span><span>🕘 Mon to Sat, 10am – 7pm IST</span></div>
+  <div><a href="mailto:pukhrajsuthar5986@gmail.com">pukhrajsuthar5986@gmail.com</a><span><a href="tel:+919783692458">+91 97836 92458</a></span></div>
+</div></div>
 
-  <main>
-    <section class="hero" id="hello">
-      <p class="file">registration.php</p>
-      <h1 class="display"><span class="ln">Pukhraj</span><span class="ln">Suthar</span></h1>
-      <div class="hero-row">
-        <div>
-          <p class="intro">I write the <mark>Magento 2 modules</mark> and <mark>Laravel APIs</mark> that run rental platforms, stores and internal dashboards. 15+ years of PHP in production.</p>
-          <div class="actions">
-            <a class="btn btn-solid" href="mailto:pukhrajsuthar5986@gmail.com">Email me</a>
-            <a class="btn btn-line" href="assets/Pukhraj_Suthar_Resume.pdf" download>Download CV</a>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Pukhraj Suthar, home">
+      <img class="mark" src="logo-6.svg" alt="" width="42" height="42">
+      <span class="word"><b>Pukhraj<em>.</em></b><small>IT Solutions</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn pri" href="#contact">Get a free quote</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:84px 0 96px">
+    <div class="wrap">
+      <div>
+        <span class="badge"><i></i> Accepting new projects</span>
+        <h1>Reliable web development for <em>growing businesses</em></h1>
+        <p class="lead">Magento 2 stores, Laravel applications, custom business tools and API integrations. Built by a senior PHP engineer with 14+ years of experience, so you deal with one expert from first call to launch.</p>
+        <div class="cta">
+          <a class="btn org" href="#contact">Get a free quote →</a>
+          <a class="btn out" href="#work">View my work</a>
+        </div>
+        <div class="checks">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Direct communication</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Clean, maintainable code</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Post-launch support</span>
+        </div>
+      </div>
+
+      <div class="visual" aria-hidden="true">
+        <div class="dash">
+          <div class="dash-h"><i></i><i></i><i></i><b>admin.yourstore.com</b></div>
+          <div class="dash-b">
+            <div class="dash-t"><h4>Sales overview</h4><span>Live</span></div>
+            <div class="kpis">
+              <div class="kpi"><small>Orders</small><b>1,284</b><em>▲ 12%</em></div>
+              <div class="kpi"><small>Revenue</small><b>₹8.4L</b><em>▲ 9%</em></div>
+              <div class="kpi"><small>Tickets</small><b>23</b><em>▼ 31%</em></div>
+            </div>
+            <div class="bars"><i style="height:38%"></i><i style="height:55%"></i><i style="height:44%"></i><i style="height:70%"></i><i style="height:58%"></i><i style="height:84%"></i><i style="height:66%"></i><i style="height:96%"></i></div>
+            <div class="rows">
+              <div><b>Contract #2041</b><span>Signed</span></div>
+              <div><b>Invoice #8830</b><span>Paid</span></div>
+            </div>
           </div>
         </div>
-        <div>
-          <div class="portrait">
-            <span aria-hidden="true">PS</span>
-            <img src="assets/photo.jpg" alt="Portrait of Pukhraj Suthar" onerror="this.remove()">
-          </div>
-          <p class="meta">Currently at Holland2Stay</p>
+        <div class="float f1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span><div>Magento 2<small>Custom modules</small></div></div>
+        <div class="float f2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg></span><div>Laravel API<small>Real-time ready</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats"><div class="wrap">
+    <div><b>14<span>+</span></b><small>Years of experience</small></div>
+    <div><b>6</b><small>Companies served</small></div>
+    <div><b>10<span>+</span></b><small>Custom modules &amp; tools</small></div>
+    <div><b>24<span>h</span></b><small>Reply time</small></div>
+  </div></div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="head c rv">
+        <span class="eyebrow">Our services</span>
+        <h2>Complete web solutions under one roof</h2>
+        <p>From a quick bug fix to a full platform, here is how I can help your business.</p>
+      </div>
+      <div class="svc">
+        <article class="s-card rv"><div class="s-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg></div><h3>Magento 2 Development</h3><p>Customise and extend your online store with modules built for your exact workflow.</p><ul><li>Custom module development</li><li>Checkout and order logic</li><li>Upgrades and performance</li></ul></article>
+        <article class="s-card rv"><div class="s-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3>Laravel Web Applications</h3><p>Secure dashboards, portals and admin systems with modern, real-time interfaces.</p><ul><li>Livewire and Alpine.js UIs</li><li>REST API development</li><li>WebSockets with Reverb</li></ul></article>
+        <article class="s-card rv"><div class="s-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.700l1-1"/></svg></div><h3>API &amp; Integrations</h3><p>Connect your systems to the tools you already use, so data flows without manual work.</p><ul><li>E-signature and logistics</li><li>Accounting and payments</li><li>Two-way data sync</li></ul></article>
+        <article class="s-card rv"><div class="s-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></div><h3>Custom Business Tools</h3><p>CRM, inventory, invoicing and task systems that replace spreadsheets and email chains.</p><ul><li>Dashboards and reports</li><li>Import and export tools</li><li>Workflow automation</li></ul></article>
+        <article class="s-card rv"><div class="s-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.500 3 14.500 0 18M12 3c-3 3.500-3 14.500 0 18"/></svg></div><h3>WordPress &amp; CodeIgniter</h3><p>Custom plugins, WooCommerce stores and improvements to existing PHP websites.</p><ul><li>Plugin development</li><li>WooCommerce customisation</li><li>Legacy site rescue</li></ul></article>
+        <article class="s-card rv"><div class="s-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.700 6.300a4 4 0 0 0-5 5L3 18l3 3 6.700-6.700a4 4 0 0 0 5-5l-2.500 2.500-2.200-.5-.5-2.200z"/></svg></div><h3>Maintenance &amp; Support</h3><p>Keep your website secure, fast and running smoothly with ongoing technical support.</p><ul><li>Bug fixing</li><li>Deployment help</li><li>Monthly retainer</li></ul></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="why">
+    <div class="wrap">
+      <div class="profile rv">
+        <div class="avatar">PS</div>
+        <h3>Pukhraj Suthar</h3>
+        <p>Senior PHP Engineer · Jaipur, India</p>
+        <div class="tl">
+          <div><b>Holland2Stay</b><span>2021 – Now</span></div>
+          <div><b>Ellementry</b><span>2019 – 2021</span></div>
+          <div><b>RG InfoTech</b><span>2018 – 2019</span></div>
+          <div><b>W3care Technologies</b><span>2014 – 2018</span></div>
         </div>
       </div>
-    </section>
-
-    <section class="about" id="about">
-      <div class="inner">
-        <p class="file">etc/module.xml</p>
-        <h2 class="display">What this module does</h2>
-        <p>I've been building web applications in PHP since 2011, across WordPress, CodeIgniter, Magento and Laravel. These days my focus is Magento 2 backend work and Laravel, including real-time features with Livewire and Reverb.</p>
-        <p>The work I enjoy most is untangling complicated business processes, such as rental contracts, e-signatures, parcel lockers, invoicing and data syncing between apps, and turning them into modules that are reliable and easy for the next developer to maintain.</p>
-      </div>
-    </section>
-
-    <section id="work">
-      <div class="inner">
-        <p class="file">Model/Work.php</p>
-        <h2 class="display">Selected work</h2>
-        <p class="lede">Filter by the stack you're hiring for.</p>
-
-        <div class="filters" role="group" aria-label="Filter projects by technology">
-          <button class="chip" aria-pressed="true" data-filter="all">All</button>
-          <button class="chip" aria-pressed="false" data-filter="magento">Magento 2</button>
-          <button class="chip" aria-pressed="false" data-filter="laravel">Laravel</button>
-          <button class="chip" aria-pressed="false" data-filter="ci">CodeIgniter</button>
-          <button class="chip" aria-pressed="false" data-filter="other">WordPress and others</button>
+      <div class="rv">
+        <span class="eyebrow">Why work with me</span>
+        <h2>An experienced engineer, not an agency middleman</h2>
+        <div class="points" style="margin-top:30px">
+          <div class="pt"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h3>14+ years of PHP</h3><p>From WordPress and Core PHP to Magento 2 and Laravel. I've seen most problems before.</p></div></div>
+          <div class="pt"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div><h3>Direct communication</h3><p>You talk to the person writing your code. No account managers, no delays.</p></div></div>
+          <div class="pt"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><div><h3>Production experience</h3><p>I run live platforms with real tenants, orders and payments, so I build for reliability.</p></div></div>
+          <div class="pt"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div><div><h3>Support after launch</h3><p>Bug fixes, upgrades and new features whenever your business needs them.</p></div></div>
         </div>
-
-        <ul class="work-list">
-          <li data-tags="magento">
-            <h3>Rental lifecycle backend<span class="client">Holland2Stay</span></h3>
-            <div><p>Magento 2 backend for the full tenant journey: search, applications, contracts, approvals, tasks and tickets, checkout and refunds.</p><span class="tags">magento-2 / php / mysql / ajax</span></div>
-          </li>
-          <li data-tags="magento">
-            <h3>E-signature and contract documents<span class="client">Holland2Stay</span></h3>
-            <div><p>SignRequest API integration for signing rental contracts online, with DOCX contracts generated and updated through PHPWord.</p><span class="tags">signrequest-api / phpword</span></div>
-          </li>
-          <li data-tags="magento">
-            <h3>Smart parcel lockers<span class="client">Holland2Stay</span></h3>
-            <div><p>Cipio API integration so tenants can receive parcels from any courier through modular smart lockers.</p><span class="tags">cipio-api / rest</span></div>
-          </li>
-          <li data-tags="magento">
-            <h3>Operations tools and mail system<span class="client">Holland2Stay</span></h3>
-            <div><p>IT requests, property task manager, invoice management, advanced reports and the H2S Mail System for email campaigns.</p><span class="tags">custom-modules / mysql</span></div>
-          </li>
-          <li data-tags="magento ci">
-            <h3>Magento to CodeIgniter sync API<span class="client">Ellementry</span></h3>
-            <div><p>Feeds store data from Magento 2 into internal dashboards for sales, inventory and reporting.</p><span class="tags">magento-2 / codeigniter / rest</span></div>
-          </li>
-          <li data-tags="ci">
-            <h3>Sales, CRM and product dashboards<span class="client">Ellementry</span></h3>
-            <div><p>Marketplace sales, CRM, retail reporting, product life cycle, team workflow and an MRP calculator, with shipping and payment APIs.</p><span class="tags">codeigniter / mysql</span></div>
-          </li>
-          <li data-tags="laravel">
-            <h3>Designer Tools and RFQ Dashboard<span class="client">Ellementry</span></h3>
-            <div><p>Design approval workflow, merchant and sample management, RFQs, leads and the Hawk Eye orders dashboard.</p><span class="tags">laravel / mysql</span></div>
-          </li>
-          <li data-tags="magento">
-            <h3>Hilite Bikes<span class="client">E-commerce store</span></h3>
-            <div><p>Magento 2 store with a custom theme integration.</p><span class="tags">magento-2 / theming</span></div>
-          </li>
-          <li data-tags="other">
-            <h3>DIY Flyer<span class="client">Product designer</span></h3>
-            <div><p>WooCommerce store where customers design their own flyers on a Fabric.js canvas.</p><span class="tags">woocommerce / fabric.js</span></div>
-          </li>
-          <li data-tags="other">
-            <h3>James Blond<span class="client">Admin panel</span></h3>
-            <div><p>Core PHP admin panel with invoicing through the XERO API.</p><span class="tags">core-php / xero-api</span></div>
-          </li>
-          <li data-tags="other">
-            <h3>Quickjustling<span class="client">Delivery platform</span></h3>
-            <div><p>OpenCart delivery platform with driver and vendor management.</p><span class="tags">opencart / php</span></div>
-          </li>
-        </ul>
-        <p class="count" aria-live="polite">Showing 11 projects</p>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="changelog">
-      <div class="inner">
-        <p class="file">CHANGELOG.md</p>
-        <h2 class="display">Release history</h2>
-        <p class="lede">Every job has been a major version.</p>
-        <ol class="changelog">
-          <li class="latest">
-            <div class="ver">6.0.0<small>Oct 2021 – now</small></div>
-            <div>
-              <h3>Magento 2 Developer</h3>
-              <p class="co">Holland2Stay, Code2Stay Private Limited, Jaipur</p>
-              <ul>
-                <li>Architected and maintain the Magento 2 backend for the complete rental lifecycle.</li>
-                <li>Added SignRequest e-signatures and Cipio smart locker integrations.</li>
-                <li>Built modules for reporting, document generation, invoicing and email campaigns.</li>
-              </ul>
-            </div>
-          </li>
-          <li>
-            <div class="ver">5.0.0<small>Sep 2019 – Oct 2021</small></div>
-            <div>
-              <h3>Senior PHP Programmer</h3>
-              <p class="co">Ellementry, Dileep Essentials Pvt. Ltd., Jaipur</p>
-              <ul><li>Full-cycle development of four internal apps in Laravel and CodeIgniter, plus a Magento sync API.</li></ul>
-            </div>
-          </li>
-          <li>
-            <div class="ver">4.0.0<small>Jul 2018 – Sep 2019</small></div>
-            <div>
-              <h3>Senior PHP Programmer</h3>
-              <p class="co">RG InfoTech Pvt. Ltd., Jaipur</p>
-              <ul><li>Magento 2 and CodeIgniter stores, with Fabric.js product configurators.</li></ul>
-            </div>
-          </li>
-          <li>
-            <div class="ver">3.0.0<small>Mar 2014 – Jun 2018</small></div>
-            <div>
-              <h3>Senior PHP Programmer</h3>
-              <p class="co">W3care Technologies, Jaipur</p>
-              <ul><li>WordPress, ExpressionEngine and Core PHP projects, XERO integrations and custom plugins.</li></ul>
-            </div>
-          </li>
-          <li>
-            <div class="ver">2.0.0<small>Jun 2012 – Mar 2014</small></div>
-            <div>
-              <h3>PHP Programmer</h3>
-              <p class="co">Dotsquares Pvt. Ltd., Jaipur</p>
-              <ul><li>WordPress plugins and Joomla templates for international clients.</li></ul>
-            </div>
-          </li>
-          <li>
-            <div class="ver">1.0.0<small>Feb 2011 – Jun 2012</small></div>
-            <div>
-              <h3>PHP Programmer, first release</h3>
-              <p class="co">Web Connect Pvt. Ltd., Surat</p>
-              <ul><li>WordPress and Core PHP websites.</li></ul>
-            </div>
-          </li>
-          <li>
-            <div class="ver">0.1.0<small>2004 – 2010</small></div>
-            <div>
-              <h3>Pre-release: education</h3>
-              <ul>
-                <li>MCA, University Computer Center (Vigyan Bhawan), Udaipur, 2007–2010</li>
-                <li>B.Sc. Mathematics, Govt. College, Sirohi, 2004–2007</li>
-              </ul>
-            </div>
-          </li>
-        </ol>
+  <section id="work">
+    <div class="wrap">
+      <div class="head c rv">
+        <span class="eyebrow">Portfolio</span>
+        <h2>Systems running in production</h2>
+        <p>A selection of platforms I have built and maintained.</p>
       </div>
-    </section>
+      <div class="cases">
+        <article class="case rv"><div class="case-top c1"><small>MAGENTO 2 · 2021 – NOW</small>Holland2Stay</div><div class="case-b"><p>A rental platform covering the whole tenant journey, from search and application to contracts, support tickets, checkout and refunds.</p><ul><li>E-signature with SignRequest</li><li>Smart parcel locker integration</li><li>Reports, invoicing, mail campaigns</li></ul></div></article>
+        <article class="case rv"><div class="case-top c2"><small>LARAVEL · CODEIGNITER</small>Ellementry</div><div class="case-b"><p>Four internal applications covering sales, designers, RFQs and the product life cycle, all synced with the Magento 2 store.</p><ul><li>Sales and CRM dashboards</li><li>Magento 2 sync API</li><li>Shipping and payment integrations</li></ul></div></article>
+        <article class="case rv"><div class="case-top c3"><small>MIXED STACK · 2011 – 2019</small>Stores &amp; configurators</div><div class="case-b"><p>Online product designers, e-commerce stores and admin systems delivered for clients across several industries.</p><ul><li>Fabric.js product designer</li><li>OpenCart delivery platform</li><li>XERO invoicing admin panel</li></ul></div></article>
+      </div>
+      <div class="tech rv"><span>PHP 8.3</span><span>Magento 2</span><span>Laravel</span><span>Livewire</span><span>Alpine.js</span><span>WordPress</span><span>CodeIgniter</span><span>MySQL</span><span>JavaScript</span><span>Node.js</span><span>REST APIs</span><span>Git</span></div>
+    </div>
+  </section>
 
-    <section id="skills">
-      <div class="inner">
-        <p class="file">composer.json</p>
-        <h2 class="display">Dependencies</h2>
-        <p class="lede">What I build with, in both formats.</p>
-        <div class="skills-wrap">
-<pre class="code"><span class="p">{</span>
-  <span class="k">"name"</span><span class="p">:</span> <span class="s">"pukhraj/suthar"</span><span class="p">,</span>
-  <span class="k">"require"</span><span class="p">: {</span>
-    <span class="k">"php"</span><span class="p">:</span> <span class="s">"^8.3"</span><span class="p">,</span>
-    <span class="k">"magento/magento2"</span><span class="p">:</span> <span class="s">"expert"</span><span class="p">,</span>
-    <span class="k">"laravel/framework"</span><span class="p">:</span> <span class="s">"advanced"</span><span class="p">,</span>
-    <span class="k">"livewire/livewire"</span><span class="p">:</span> <span class="s">"*"</span><span class="p">,</span>
-    <span class="k">"laravel/reverb"</span><span class="p">:</span> <span class="s">"*"</span><span class="p">,</span>
-    <span class="k">"codeigniter/framework"</span><span class="p">:</span> <span class="s">"advanced"</span><span class="p">,</span>
-    <span class="k">"wordpress/core"</span><span class="p">:</span> <span class="s">"advanced"</span><span class="p">,</span>
-    <span class="k">"ext-mysql"</span><span class="p">:</span> <span class="s">"*"</span>
-  <span class="p">},</span>
-  <span class="k">"integrations"</span><span class="p">: [</span>
-    <span class="s">"signrequest"</span><span class="p">,</span> <span class="s">"cipio"</span><span class="p">,</span> <span class="s">"xero"</span><span class="p">,</span>
-    <span class="s">"payment-gateways"</span><span class="p">,</span> <span class="s">"shipping-apis"</span>
-  <span class="p">],</span>
-  <span class="k">"since"</span><span class="p">:</span> <span class="s">"2011"</span>
-<span class="p">}</span></pre>
-          <div class="plain">
-            <h3>Platforms</h3>
-            <p>Magento 2, Laravel, WordPress, CodeIgniter, ExpressionEngine, OpenCart, Zend, Phalcon</p>
-            <h3>Modern Laravel</h3>
-            <p>Livewire, Alpine.js, Reverb and Echo for WebSockets and presence channels</p>
-            <h3>Languages and data</h3>
-            <p>PHP 8.3, JavaScript, jQuery, Ajax, HTML, CSS, MySQL</p>
-            <h3>Delivery</h3>
-            <p>Git, Docker, LAMP and XAMPP, cPanel deployment</p>
+  <section id="process" class="proc">
+    <div class="wrap">
+      <div class="head c rv">
+        <span class="eyebrow">How it works</span>
+        <h2>A clear process from idea to launch</h2>
+        <p>No surprises. You know what is happening at every stage.</p>
+      </div>
+      <div class="steps">
+        <div class="step rv"><h3>Discuss</h3><p>Share your requirements. I reply within one working day with questions or ideas.</p></div>
+        <div class="step rv"><h3>Plan &amp; quote</h3><p>A clear scope, timeline and price, either fixed or hourly.</p></div>
+        <div class="step rv"><h3>Build</h3><p>Regular progress updates and early previews so you can give feedback.</p></div>
+        <div class="step rv"><h3>Launch &amp; support</h3><p>Deployment, handover and ongoing support after go-live.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="head c rv">
+        <span class="eyebrow">FAQ</span>
+        <h2>Common questions</h2>
+      </div>
+      <div class="faq rv">
+        <details open><summary>What kind of projects do you take on?</summary><p>Magento 2 modules and fixes, Laravel applications and APIs, WordPress plugins, third-party integrations and custom business tools. Small fixes and larger builds are both welcome.</p></details>
+        <details><summary>How do you price your work?</summary><p>Fixed price for clearly scoped projects, or an hourly or monthly rate for ongoing work and support. You get a written quote before any work starts.</p></details>
+        <details><summary>Do you work with international clients?</summary><p>Yes. I am based in Jaipur (IST) and communicate by email, WhatsApp or video call, with overlap for most time zones.</p></details>
+        <details><summary>Will you support the project after launch?</summary><p>Yes. I offer bug fixing, upgrades and new features through a support window or a monthly retainer.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="cbox rv">
+        <div class="cl">
+          <h2>Let's discuss your project</h2>
+          <p>Tell me what you need and I will reply within one working day with next steps.</p>
+          <div class="ways">
+            <a href="mailto:pukhrajsuthar5986@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><div><small>Email</small><span>pukhrajsuthar5986@gmail.com</span></div></a>
+            <a href="https://wa.me/919783692458"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-13.400 7.800L3 21l1.300-4.400A9 9 0 1 1 21 12z"/></svg><div><small>WhatsApp</small><span>+91 97836 92458</span></div></a>
+            <a href="https://www.linkedin.com/in/pukhraj-suthar-30ba6743"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 8v.01M12 17v-6M12 13a3 3 0 0 1 6 0v4"/></svg><div><small>LinkedIn</small><span>pukhraj-suthar</span></div></a>
           </div>
         </div>
+        <form id="f">
+          <h3>Request a free quote</h3>
+          <div class="row">
+            <label>Your name<input name="name" required autocomplete="name"></label>
+            <label>Email address<input name="email" type="email" required autocomplete="email"></label>
+          </div>
+          <label>Service needed
+            <select name="service">
+              <option>Magento 2 development</option>
+              <option>Laravel web application / API</option>
+              <option>API integration</option>
+              <option>WordPress / CodeIgniter</option>
+              <option>Custom business tool</option>
+              <option>Maintenance &amp; support</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label>Project details<textarea name="msg" required placeholder="Briefly describe what you need built or fixed"></textarea></label>
+          <button class="btn org" type="submit" style="justify-content:center">Send enquiry →</button>
+          <p class="note">This opens your email app with the message ready to send.</p>
+        </form>
       </div>
-    </section>
+    </div>
+  </section>
+</main>
 
-    <section class="contact" id="contact">
-      <div class="inner">
-        <p class="file">README.md</p>
-        <h2 class="display">Need a Magento or Laravel developer?</h2>
-        <p class="lede">Custom modules, API integrations, or a backend that needs fixing. Email me and I'll reply within a day.</p>
-        <a class="mail" href="mailto:pukhrajsuthar5986@gmail.com">pukhrajsuthar5986@gmail.com</a>
-        <div class="links">
-          <a href="https://wa.me/919783692458">WhatsApp</a>
-          <a href="https://www.linkedin.com/in/pukhraj-suthar-30ba6743">LinkedIn</a>
-          <!--a href="https://github.com/YOUR-GITHUB">GitHub</a-->
-          <a href="assets/Pukhraj_Suthar_Resume.pdf" download>Download CV</a>
-        </div>
-      </div>
-    </section>
-    <footer>© 2026 Pukhraj Suthar, Jaipur</footer>
-  </main>
-</div>
+<footer><div class="wrap"><span>© <span id="y"></span> Pukhraj Suthar. All rights reserved.</span><a href="assets/Pukhraj_Suthar_Resume.pdf">Download CV</a></div></footer>
+
+<a class="wa" href="https://wa.me/919783692458" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-13.400 7.800L3 21l1.300-4.400A9 9 0 1 1 21 12z"/></svg></a>
 
 <script>
-  // Project filter
-  const chips = document.querySelectorAll('.chip');
-  const items = document.querySelectorAll('.work-list li');
-  const count = document.querySelector('.count');
-  chips.forEach(chip => chip.addEventListener('click', () => {
-    chips.forEach(c => c.setAttribute('aria-pressed', c === chip));
-    const f = chip.dataset.filter;
-    let shown = 0;
-    items.forEach(li => {
-      const match = f === 'all' || li.dataset.tags.split(' ').includes(f);
-      li.hidden = !match;
-      if (match) shown++;
-    });
-    count.textContent = 'Showing ' + shown + (shown === 1 ? ' project' : ' projects');
-  }));
-
-  // Highlight current file in the tree
-  const links = document.querySelectorAll('.tree a');
-  const byId = {};
-  links.forEach(a => byId[a.getAttribute('href').slice(1)] = a);
-  const obs = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        links.forEach(a => a.classList.remove('active'));
-        const a = byId[e.target.id];
-        if (a) {
-          a.classList.add('active');
-          if (window.innerWidth <= 960) a.scrollIntoView({ inline: 'center', block: 'nearest' });
-        }
-      }
-    });
-  }, { rootMargin: '-40% 0px -55% 0px' });
-  document.querySelectorAll('main section[id]').forEach(s => obs.observe(s));
+document.getElementById('y').textContent=new Date().getFullYear();
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var d=new FormData(this);
+  var body='Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\nService: '+d.get('service')+'\n\n'+d.get('msg');
+  location.href='mailto:pukhrajsuthar5986@gmail.com?subject='+encodeURIComponent('Project enquiry: '+d.get('service'))+'&body='+encodeURIComponent(body);
+});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
 </script>
 </body>
 </html>
